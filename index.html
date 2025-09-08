@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mi Portfolio</title>
+  <!-- Vincular CSS externo -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+  <header>
+    <nav class="header">
+      <div class="logo">Mi Portfolio</div>
+      <ul class="lista de links">
+        <li><a href="#inicio">Inicio</a></li>
+        <li><a href="#acerca">Acerca de</a></li>
+        <li><a href="#habilidades">Habilidades</a></li>
+        <li><a href="#proyectos">Proyectos</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <div id="inicio" class="presentacion">
+    <h1>¡Hola! Soy <span>Natalia Rodriguez</span></h1>
+    <p>Estudiante de secundaria interesada en el mundo de la tecnología y la creación de páginas web.</p>
+    <button onclick="scrollToContact()">¡Hablemos!</button>
+  </div>
+
+  <section id="acerca" class="acerca">
+    <h2>Acerca de Mí</h2>
+    <div class="acerca-contenido">
+      <img src="assests/img/perfil.jpg" alt="Perfil">
+      <p>
+         Soy estudiante de secundaria y me estoy iniciando en el desarrollo web.  
+        Me gusta aprender cosas nuevas, especialmente relacionadas con la programación y el diseño.  
+        Además de la tecnología, me apasiona trabajar en equipo, ayudar a los demás y encontrar soluciones creativas a los problemas.
+        <br><br>
+        Aunque recién estoy empezando, tengo muchas ganas de seguir aprendiendo y mejorar mis conocimientos en HTML, CSS y JavaScript, para en el futuro crear páginas web completas y funcionales. 
+      </p>
+    </div>
+  </section>
+
+  <section id="habilidades">
+    <h2>Mis Habilidades</h2>
+    <div class="skills">
+      <div class="skill">
+        <p>Bases de HTML Y CSS</p>
+        <div class="barra">
+          <div style="width:90%"></div>
+        </div><span>90%</span>
+      </div>
+      <div class="skill">
+        <p>Creatividad</p>
+        <div class="barra">
+          <div style="width:85%"></div>
+        </div><span>85%</span>
+      </div>
+      <div class="skill">
+        <p>Trabajo en equipo</p>
+        <div class="barra">
+          <div style="width:80%"></div>
+        </div><span>80%</span>
+      </div>
+      <div class="skill">
+        <p>Responsabilidad y compromiso</p>
+        <div class="barra">
+          <div style="width:95%"></div>
+        </div><span>100%</span>
+      </div>
+    </div>
+  </section>
+
+  <aside id="proyectos" class="proyectos">
+    <h2>Mis Proyectos</h2>
+    <div class="proyectos-grid">
+      <div class="card">
+        <h3>Proyecto 1</h3>
+        <p><strong>Pagina personal Sencilla</strong><br>Mi primer intento en HTML y CSS, con un diseño básico pero funcional.</p>
+        <a href="#">Ver proyecto →</a>
+      </div>
+      <div class="card">
+        <h3>Proyecto 2</h3>
+        <p><strong>Juego en JavaScript</strong><br>Un pequeño juego de tres en línea que desarrollé como práctica.
+        </p>
+        <a href="#">Ver proyecto →</a>
+      </div>
+      <div class="card">
+        <h3>Proyecto 3</h3>
+        <p><strong>Diseño Creativo</strong><br>Una página de prueba donde experimenté con colores, estilos y tipografías.</p>
+        <a href="#">Ver proyecto →</a>
+      </div>
+    </div>
+  </aside>
+
+  <section id="contacto" class="contacto">
+    <h2>Contáctame</h2>
+    <div class="contacto-grid">
+      <div class="info">
+        <p><strong>Email:</strong> natalia.rodi@gmail.com</p>
+        <p><strong>Teléfono:</strong> 098 150 916</p>
+        <p><strong>Ubicación:</strong> Paysandú, Uruguay</p>
+      </div>
+      <form>
+        <input type="text" placeholder="Nombre" required>
+        <input type="email" placeholder="Email" required>
+        <textarea placeholder="Mensaje" required></textarea>
+        <button type="submit">Enviar Mensaje</button>
+      </form>
+    </div>
+  </section>
+
+  <footer>
+    <p>2025 Mi Portfolio. Todos los derechos reservados.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>

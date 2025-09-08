@@ -1,0 +1,139 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #5577d6;
+  margin: 0;
+  padding: 0;
+}
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+header {
+  background-color: #1825da;
+  color: rgba(255, 255, 255, 0.848);
+  text-align: center;
+  padding: 20px;
+}
+.foto-perfil {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 4px solid white;
+
+}
+.presentacion {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  color: white;
+}
+
+/* Secciones */
+section {
+  background: rgb(255, 255, 255);
+  margin: 2px;
+  padding: 15px;
+  border-radius: 10px;
+  text-align: right;
+}
+.acerca img {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  text-align: left;
+}
+
+.habilidades{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.skills {
+  max-width: 700px;
+  margin: auto;
+}
+
+.skill {
+  margin: 1rem 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.barra {
+  background: #ddd;
+  border-radius: 20px;
+  width: 70%;
+  margin: 0 1rem;
+  height: 12px;
+  overflow: hidden;
+}
+
+.barra div {
+  background: linear-gradient(to right, #1c92d2, #3a6073);
+  height: 100%;
+}
+footer {
+  background: #0d47a1;
+  color: white;
+  text-align: center;
+  padding: 10px;
+}
+.proyectos {
+  padding: 3rem 2rem;
+  text-align: center;
+}
+
+.proyectos-grid {
+  display: flex;
+  justify-content: center;
+  gap: 1.5rem;
+  margin-top: 2rem;
+}
+
+.card {
+  background: white;
+  padding: 1.5rem;
+  border-radius: 10px;
+  width: 250px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.card a {
+  display: inline-block;
+  margin-top: 1rem;
+  color: #3282b8;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.contacto {
+  padding: 3rem 2rem;
+  background: #f7f7f7;
+  text-align: center;
+}
+
+.boton-interactivo {
+    background-color: #4CAF50; /* Verde bonito */
+    color: white;
+    padding: 15px 30px;
+    font-size: 18px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+/* Efecto al pasar el mouse */
+.boton-interactivo:hover {
+    background-color: #45a049;
+}
+
+/* Efecto al hacer clic */
+.boton-interactivo:active {
+    transform: scale(1.1); /* Agranda un 10% */
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3); /* Sombra */
+}
